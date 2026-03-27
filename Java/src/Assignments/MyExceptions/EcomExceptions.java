@@ -12,4 +12,5 @@ public class EcomExceptions {
     public class ShippingException extends Exception {
         public ShippingException(String msg) { super(msg); }
     }
+
 }
