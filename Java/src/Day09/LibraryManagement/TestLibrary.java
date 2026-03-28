@@ -1,5 +1,7 @@
 package Day09.LibraryManagement;
 
+import Day09.LibraryManagement.CustomException.OutOfStockException;
+
 import java.util.Scanner;
 
 public class TestLibrary {

@@ -1,5 +1,8 @@
 package Day09.LibraryManagement;
 
+import Day09.LibraryManagement.CustomException.OutOfStockException;
+import Day09.LibraryManagement.CustomException.StudentNotFoundException;
+
 import java.util.ArrayList;
 import java.util.Scanner;
 
@@ -9,12 +12,12 @@ public class Library {
     Scanner sc = new Scanner(System.in);
 
     public void addbook() {
-        bookList.add(new Book(4, "ashyabhai", "cprogramming"));
+        bookList.add(new Book(1, "ashyabhai", "cprogramming"));
         bookList.add(new Book(1, "Pratiksha", "Java"));
         bookList.add(new Book(2, "Vijay", "Python"));
         bookList.add(new Book(3, "pranita", "csharp"));
-        bookList.add(new Book(5, "ruchika", "spring"));
-        bookList.add(new Book(6, "akshara", "sql"));
+        bookList.add(new Book(2, "ruchika", "spring"));
+        bookList.add(new Book(2, "akshara", "sql"));
 
         studentList.add(new Student(1, "Vijay"));
         studentList.add(new Student(2, "Ashish"));
@@ -99,7 +102,8 @@ public class Library {
         if (!found) {
             try {
                 throw new StudentNotFoundException();
-            } catch (StudentNotFoundException e) {
+            }
+            catch (StudentNotFoundException e) {
                 System.out.println("Error: " + e.getMessage());
             }
         }
